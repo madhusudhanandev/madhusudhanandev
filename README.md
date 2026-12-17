@@ -1,26 +1,24 @@
 # Madhusudhanan Balaji
 
-Computer Science and Engineering undergraduate at VIT Chennai. I'm interested in software engineering, systems and applied AI. I write most of my code in C++ and Python.
+Computer Science and Engineering undergraduate at VIT Chennai. I write most of my code in C++ and Python, and problem solving is where I'm strongest: I practise data structures and algorithms on [LeetCode](https://leetcode.com/u/Madhusudhanan123321/), mainly in C++.
 
-- **Problem solving:** I practise data structures and algorithms on [LeetCode](https://leetcode.com/u/Madhusudhanan123321/), mostly in C++.
-- **Research:** machine-learning side-channel analysis of AES implementations, using the ASCAD dataset.
-- **Currently learning:** Go, and how LLM-based applications are built and evaluated.
+I'm interested in systems engineering, applied AI and computer security. The projects below are student projects, most of them built in teams. Each repository's README says what I worked on.
 
-## Projects
+## Featured projects
 
-All of these are student projects built in teams. Each repository's README explains what I worked on.
+**[CloudMesh](https://github.com/madhusudhanandev/CloudMesh)**: an inventory service built to learn how to run an application across a small cluster. I wrote the original authentication and inventory API in Python (FastAPI, PostgreSQL); a teammate built most of the K3s deployment. *Repository private until its security clean-up is complete.*
 
-| Project | What it is | My part |
-|---|---|---|
-| [Spider-Sense](https://github.com/madhusudhanandev/Spider-Sense) | Hackathon prototype for scam detection: analyses text, URLs, screenshots and audio, and scores risk with a rule-based engine. Python, FastAPI, PostgreSQL, LLM APIs. | Backend contributor, team of four |
-| CloudMesh *(repository currently private)* | Inventory management API, containerised with Docker and deployed on a small K3s cluster. Python, FastAPI, PostgreSQL. | Original backend: authentication and inventory API |
-| [FinSight](https://github.com/madhusudhanandev/FinSight) | Hackathon prototype: four rule-based analysis agents run in parallel over demo market data. Python, FastAPI, React. | Team project |
+**[Spider-Sense](https://github.com/madhusudhanandev/Spider-Sense)**: a hackathon prototype for detecting scams in messages, links, screenshots and audio. It combines LLM analysis with a rule-based risk score, and groups related reports into campaigns. I was one of four team members and worked on the backend.
+
+**[ML side-channel analysis of AES](https://github.com/madhusudhanandev/ml-side-channel-analysis)**: research on whether a masked AES implementation leaks through EM traces (ASCAD dataset), using SNR analysis with shuffled-label controls and neural-network baselines. The results so far are negative, and the repository documents them as such.
+
+Other: [FinSight](https://github.com/madhusudhanandev/FinSight), a small hackathon prototype that runs rule-based analysis agents concurrently.
 
 ## Languages and tools
 
 - **Most comfortable:** C++, Python
-- **Have used in projects:** C, Java, SQL, FastAPI, PostgreSQL, Docker, Git, Linux
-- **Learning:** Go, LLM-based applications
+- **Also used:** C, Java, SQL
+- **Used in projects, still learning:** FastAPI, PostgreSQL, Docker, Kubernetes (K3s), TensorFlow, LLM APIs
 
 ## Contact
 
